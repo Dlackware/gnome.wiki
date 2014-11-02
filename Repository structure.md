@@ -1,6 +1,4 @@
-# Repository structure
-
-## Script repositories
+# Script repositories
 
 There are two of them. The systemd repository https://github.com/Dlackware/systemd is the basement for the Gnome build scripts https://github.com/Dlackware/gnome. They contain:
 
@@ -11,6 +9,6 @@ All scripts are categorized into slackware groups ("a/", "ap/", "d/" and so on) 
 
 Release branching model is used for both script repositories. 
 
-## Build system
+# Build system
 
 There is also a third repository with help scripts (https://github.com/Dlackware/dlackware). For this repository the feature branching model can be used.
