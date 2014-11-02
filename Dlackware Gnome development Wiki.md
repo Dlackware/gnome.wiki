@@ -1,5 +1,3 @@
-# Dlackware Gnome development Wiki
-
 ## Current development
 slackware-current and gnome 3.14 are used for the current development. Target release should be Gnome 3.14/3.16 for the next stable Slackware version.
 
